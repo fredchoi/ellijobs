@@ -1,130 +1,440 @@
 <!DOCTYPE html>
 <html lang="ko">
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>ellijobs — 바이브코딩 일감 연결 허브</title>
-    <meta name="description" content="ellijobs — 바이브코딩 전용 일감 연결 허브. 엘리랩스에서 운영 예정.">
-    <meta name="keywords" content="ellijobs, vibe coding, 바이브코딩, 일감 매칭, freelance, ellilabs, 엘리랩스">
-    <meta name="author" content="ellilabs">
-    <link rel="canonical" href="https://www.ellijobs.com/">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>엘리잡스 — AI 고수에게 일 맡기는 곳 | 블로그 자동 발행·매일 자동 보고 구축</title>
+  <meta name="description" content="일은 맡기고, 결과만 받으세요. 엘리잡스는 AI로 일하는 고수에게 블로그 자동 발행, 매일 자동 보고 같은 일을 정해진 가격과 범위로 맡기는 곳입니다. 첫 번째 고수는 AI 직원과 함께 운영되는 회사 엘리랩스입니다.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.ellijobs.com/">
+  <meta name="author" content="엘리랩스">
+  <meta name="theme-color" content="#ffffff">
 
-    <!-- Open Graph -->
-    <meta property="og:type" content="website">
-    <meta property="og:site_name" content="ellijobs">
-    <meta property="og:title" content="ellijobs — 바이브코딩 일감 연결 허브">
-    <meta property="og:description" content="바이브코딩 전용 일감 연결 허브. 엘리랩스에서 운영 예정.">
-    <meta property="og:url" content="https://www.ellijobs.com/">
-    <meta property="og:locale" content="ko_KR">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="엘리잡스">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:url" content="https://www.ellijobs.com/">
+  <meta property="og:title" content="엘리잡스 — 일은 맡기고, 결과만 받으세요">
+  <meta property="og:description" content="AI로 일하는 고수에게 블로그 자동 발행·매일 자동 보고를 정해진 가격과 범위로 맡기세요. 첫 번째 고수는 엘리랩스입니다.">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="엘리잡스 — 일은 맡기고, 결과만 받으세요">
+  <meta name="twitter:description" content="AI로 일하는 고수에게 정해진 가격과 범위로 일을 맡기는 곳.">
 
-    <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="ellijobs — 바이브코딩 일감 연결 허브">
-    <meta name="twitter:description" content="바이브코딩 전용 일감 연결 허브. 엘리랩스에서 운영 예정.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="/css/site.css?v=20261228">
 
-    <meta name="robots" content="index, follow">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://www.ellijobs.com/#org",
+        "name": "엘리잡스",
+        "alternateName": "ellijobs",
+        "url": "https://www.ellijobs.com/",
+        "logo": "https://www.ellijobs.com/favicon.svg",
+        "description": "AI로 일하는 고수에게 정해진 가격과 범위로 일을 맡기는 곳. 엘리랩스가 운영합니다.",
+        "parentOrganization": {"@type": "Organization", "name": "엘리랩스", "url": "https://ellilabs.com/"},
+        "sameAs": ["https://ellilabs.com/", "https://www.youtube.com/@ellijobs"]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://www.ellijobs.com/#website",
+        "url": "https://www.ellijobs.com/",
+        "name": "엘리잡스",
+        "inLanguage": "ko-KR",
+        "publisher": {"@id": "https://www.ellijobs.com/#org"}
+      },
+      {
+        "@type": "Service",
+        "@id": "https://www.ellijobs.com/#svc-blog",
+        "name": "AI 블로그 자동 작성+발행 시스템 구축 (스탠다드)",
+        "serviceType": "블로그 자동화 구축",
+        "description": "블로거·워드프레스 중 1곳에 주제 선택, AI 초안, 품질 채점, 예약 발행 흐름 1개를 구축합니다. 작업일 5일, 수정 2회, 소스 코드 제공.",
+        "provider": {"@id": "https://www.ellijobs.com/#org"},
+        "areaServed": "KR",
+        "offers": {"@type": "Offer", "price": "150000", "priceCurrency": "KRW", "availability": "https://schema.org/PreOrder"}
+      },
+      {
+        "@type": "Service",
+        "@id": "https://www.ellijobs.com/#svc-report",
+        "name": "AI 업무 비서 구축 — 매일 자동 보고 1종 (스탠다드)",
+        "serviceType": "업무 자동화 구축",
+        "description": "자료 1곳을 매일 모아 요약 보고 1종을 텔레그램 또는 이메일로 보내는 흐름을 구축합니다. 작업일 5일, 수정 2회, 소스 코드 제공.",
+        "provider": {"@id": "https://www.ellijobs.com/#org"},
+        "areaServed": "KR",
+        "offers": {"@type": "Offer", "price": "180000", "priceCurrency": "KRW", "availability": "https://schema.org/PreOrder"}
+      },
+      {
+        "@type": "Book",
+        "@id": "https://www.ellijobs.com/#book-blog-manual",
+        "name": "AI COO 운영 매뉴얼 — 블로그 자동 발행 + 4대 검색엔진 등록",
+        "bookFormat": "https://schema.org/EBook",
+        "inLanguage": "ko",
+        "publisher": {"@type": "Organization", "name": "엘리랩스"},
+        "offers": {"@type": "Offer", "price": "19000", "priceCurrency": "KRW", "availability": "https://schema.org/InStock", "url": "https://smartstore.naver.com/ellilabs/products/13960864781"}
+      },
+      {
+        "@type": "Book",
+        "@id": "https://www.ellijobs.com/#book-checklist",
+        "name": "검색등록·색인 진단 체크리스트 + 엑셀 기록표",
+        "bookFormat": "https://schema.org/EBook",
+        "inLanguage": "ko",
+        "publisher": {"@type": "Organization", "name": "엘리랩스"},
+        "offers": {"@type": "Offer", "price": "9000", "priceCurrency": "KRW", "availability": "https://schema.org/InStock", "url": "https://smartstore.naver.com/ellilabs/products/13960865812"}
+      },
+      {
+        "@type": "Book",
+        "@id": "https://www.ellijobs.com/#book-solo-ai",
+        "name": "1인 사업자 AI 업무 자동화",
+        "bookFormat": "https://schema.org/EBook",
+        "inLanguage": "ko",
+        "publisher": {"@type": "Organization", "name": "엘리랩스"},
+        "offers": {"@type": "Offer", "price": "19900", "priceCurrency": "KRW", "availability": "https://schema.org/InStock", "url": "https://smartstore.naver.com/ellilabs/products/13960863499"}
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "맞춤 범위로 만들어 줄 수도 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "지금은 가격과 범위가 정해진 상품만 판매합니다. 맞춤 범위가 필요하시면 대기자 명단에서 안내를 먼저 받아 보세요."}},
+          {"@type": "Question", "name": "제 계정 비밀번호를 알려 드려야 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요. 비밀번호는 받지 않습니다. API 키와 블로그 연결 인증은 그림 안내를 보고 고객님이 직접 발급합니다."}},
+          {"@type": "Question", "name": "검색 순위나 수익을 보장하나요?", "acceptedAnswer": {"@type": "Answer", "text": "보장하지 않습니다. 정해진 범위의 시스템을 만들어 드리고, 시험 운행 결과로 동작을 확인해 드립니다."}},
+          {"@type": "Question", "name": "운영비가 따로 드나요?", "acceptedAnswer": {"@type": "Answer", "text": "AI 서비스 사용료는 고객님 계정으로 직접 청구됩니다. 블로그 글 1편에 약 100~500원 정도로 예상하며, 모델과 분량에 따라 달라집니다."}}
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <!--PREVIEW_RIBBON-->
 
-    <link rel="icon" href="favicon.svg" type="image/svg+xml">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/styles.css">
-    <style>
-      .soon-wrap {
-        min-height: 100vh;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        padding: 2rem 1.5rem;
-        position: relative;
-      }
-      .soon-inner {
-        max-width: 42rem;
-        text-align: center;
-        position: relative;
-        z-index: 1;
-      }
-      .soon-symbol {
-        display: inline-flex;
-        margin-bottom: 2rem;
-      }
-      .soon-title {
-        font-size: clamp(2rem, 5vw, 3.25rem);
-        font-weight: 700;
-        line-height: 1.15;
-        margin: 0 0 1.25rem;
-      }
-      .soon-desc {
-        font-size: 1.05rem;
-        line-height: 1.7;
-        color: rgba(255, 255, 255, 0.72);
-        margin: 0 0 2rem;
-      }
-      .soon-operator {
-        display: inline-flex;
-        align-items: center;
-        gap: 0.5rem;
-        padding: 0.6rem 1.1rem;
-        background: rgba(255, 255, 255, 0.04);
-        border: 1px solid rgba(255, 255, 255, 0.08);
-        border-radius: 999px;
-        font-size: 0.9rem;
-        color: rgba(255, 255, 255, 0.78);
-      }
-      .soon-operator a {
-        color: var(--accent);
-        text-decoration: none;
-        font-weight: 600;
-      }
-      .soon-operator a:hover { text-decoration: underline; }
-      .soon-footer {
-        margin-top: 3rem;
-        font-size: 0.8rem;
-        color: rgba(255, 255, 255, 0.4);
-      }
-    </style>
-  </head>
-  <body>
-    <main class="soon-wrap">
-      <div class="hero-grid"></div>
-      <div class="soon-inner">
-        <div class="soon-symbol">
-          <svg width="84" height="84" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <defs>
-              <linearGradient id="hero-grad" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
-                <stop stop-color="#7B6CF6"/>
-                <stop offset="1" stop-color="#00CEC9"/>
-              </linearGradient>
-              <clipPath id="hero-clip">
-                <rect x="100" y="110" width="312" height="152"/>
-                <rect x="100" y="262" width="230" height="150"/>
-              </clipPath>
-            </defs>
-            <rect width="512" height="512" rx="114" fill="url(#hero-grad)"/>
-            <g transform="rotate(-45, 256, 262)">
-              <circle cx="256" cy="262" r="130" fill="none" stroke="#fff" stroke-width="48" clip-path="url(#hero-clip)"/>
-              <line x1="256" y1="262" x2="390" y2="262" stroke="#fff" stroke-width="48" stroke-linecap="round"/>
-            </g>
-          </svg>
+  <header class="hdr">
+    <div class="wrap">
+      <a class="logo" href="/" aria-label="엘리잡스 홈">
+        <svg width="30" height="30" viewBox="0 0 512 512" fill="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="lg" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse"><stop stop-color="#7B6CF6"/><stop offset="1" stop-color="#00CEC9"/></linearGradient>
+            <clipPath id="lc"><rect x="100" y="110" width="312" height="152"/><rect x="100" y="262" width="230" height="150"/></clipPath>
+          </defs>
+          <rect width="512" height="512" rx="114" fill="url(#lg)"/>
+          <g transform="rotate(-45, 256, 262)"><circle cx="256" cy="262" r="130" fill="none" stroke="#fff" stroke-width="48" clip-path="url(#lc)"/><line x1="256" y1="262" x2="390" y2="262" stroke="#fff" stroke-width="48" stroke-linecap="round"/></g>
+        </svg>
+        엘리잡스<small>ellijobs</small>
+      </a>
+      <nav class="nav" aria-label="주요 메뉴">
+        <a href="#products">상품</a>
+        <a href="#process">진행 방식</a>
+        <a href="#staff">AI 직원</a>
+        <a href="#cases">사례</a>
+        <a href="#faq">자주 묻는 질문</a>
+      </nav>
+      <a class="hdr-cta" href="#products">상품 보기</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="eyebrow">AI 고수에게 일 맡기는 곳</span>
+          <h1>일은 맡기고,<br><em>결과만 받으세요</em></h1>
+          <p class="lead">AI로 일하는 고수가 블로그 자동 발행, 매일 자동 보고 같은 일을 <b>정해진 가격과 범위</b>로 만들어 드립니다. 첫 번째 고수는 AI 직원과 함께 운영되는 회사, 엘리랩스입니다.</p>
+          <div class="hero-btns">
+            <a class="btn btn-primary" href="#products">상품 보기</a>
+            <a class="btn btn-ghost" href="#waitlist">대기자 명단</a>
+          </div>
+          <ul class="trust">
+            <li>가격·범위 고정, 따로 견적 없음</li>
+            <li>결제는 크몽·네이버 스마트스토어</li>
+            <li>비밀번호는 받지 않아요</li>
+          </ul>
         </div>
 
-        <h1 class="soon-title">ellijobs</h1>
-
-        <p class="soon-desc">
-          바이브코딩 전용 일감 연결 허브.<br>
-          AI와 함께 코드를 짓는 사람들을 위한 새로운 일감 매칭 플랫폼을 준비 중입니다.
-        </p>
-
-        <div class="soon-operator">
-          본 서비스는 <a href="https://ellilabs.com" target="_blank" rel="noopener noreferrer">엘리랩스</a>에서 운영 예정입니다.
-        </div>
-
-        <p class="soon-footer">© <span id="year"></span> ellijobs · ellilabs</p>
+        <aside class="report" aria-label="AI 직원 아침 보고 화면 예시">
+          <div class="report-top"><b>오늘의 아침 보고</b><span>화면 예시</span></div>
+          <div class="report-row">
+            <div class="avatar av-elli">엘</div>
+            <p><b>엘리 · 운영총괄</b>어제 할 일 점검 완료. 사람 확인이 필요한 건만 따로 모았어요.<br><span class="chip chip-wait">확인 필요 1건</span></p>
+          </div>
+          <div class="report-row">
+            <div class="avatar av-blog">블</div>
+            <p><b>블로그 담당</b>글 1편 초안 → 100점 품질 채점 통과 → 예약 발행.<br><span class="chip chip-ok">발행 확인</span></p>
+          </div>
+          <div class="report-row">
+            <div class="avatar av-shorts">쇼</div>
+            <p><b>쇼츠 담당</b>쇼츠 1편 대본·음성·자막 품질 검사 통과, 예약 업로드.<br><span class="chip chip-ok">예약 완료</span></p>
+          </div>
+          <p class="report-foot">엘리랩스가 매일 받는 보고를 단순화한 예시 화면입니다.</p>
+        </aside>
       </div>
-    </main>
+    </section>
 
-    <script>
-      document.getElementById('year').textContent = new Date().getFullYear();
-    </script>
-  </body>
+    <section class="stats" aria-label="엘리랩스 운영 숫자">
+      <div class="wrap">
+        <ul>
+          <li><strong>4개</strong><span>Google Play 출시 앱</span></li>
+          <li><strong>6개</strong><span>운영 중인 유튜브 채널</span></li>
+          <li><strong>80편</strong><span>블로그 자동 발행 기록<br>(2026.11.25~12.28)</span></li>
+          <li><strong>502건</strong><span>콘텐츠 100점 품질 채점<br>(2026.12.2~12.28)</span></li>
+        </ul>
+        <p class="note">엘리랩스 내부 운영 기록(발행 원장·채점 원장, 2026-12-28 기준)의 건수입니다. 검색 노출이나 수익을 뜻하지 않습니다.</p>
+      </div>
+    </section>
+
+    <section class="sec sec-soft" id="products">
+      <div class="wrap">
+        <div class="sec-head">
+          <p class="kicker">바로 구매할 수 있는 상품</p>
+          <h2>견적 기다릴 필요 없이,<br>가격과 범위를 보고 고르세요</h2>
+          <p>모든 상품은 무엇을 해 드리는지, 얼마인지, 언제 받는지가 정해져 있습니다. 결제는 크몽 또는 네이버 스마트스토어·크티에서 진행됩니다.</p>
+        </div>
+
+        <div class="grid grid-products">
+          <article class="card card-featured">
+            <div class="card-tag"><span class="tag tag-build">구축 상품</span><span class="tag tag-auto">구매 후 대부분 자동 진행</span></div>
+            <h3>AI 블로그 자동 작성+발행 시스템 구축</h3>
+            <p class="desc">주제를 고르면 AI가 초안을 쓰고, 품질 채점을 통과한 글만 예약 발행하는 흐름을 고객님 블로그에 만들어 드립니다.</p>
+            <p class="price">150,000원<small>스탠다드</small></p>
+            <ul class="spec">
+              <li><b>범위</b><span>블로거·워드프레스 중 1곳, 발행 흐름 1개</span></li>
+              <li><b>받는 것</b><span>소스 코드·설정, 운영 가이드, 테스트 글 3편 채점표</span></li>
+              <li><b>기간</b><span>5일 · 수정 2회</span></li>
+            </ul>
+            <div class="card-btns">
+              <a class="btn btn-primary btn-sm js-buy" data-buy="kmong-910855" href="https://kmong.com/gig/910855" target="_blank" rel="noopener" hidden>크몽에서 구매</a>
+              <span class="btn btn-sm js-soon" data-soon="kmong-910855" aria-disabled="true">구매 준비 중</span>
+            </div>
+            <p class="card-note">판매 페이지를 준비하고 있어요. 먼저 안내받으려면 대기자 명단을 이용해 주세요.</p>
+          </article>
+
+          <article class="card card-featured">
+            <div class="card-tag"><span class="tag tag-build">구축 상품</span><span class="tag tag-auto">구매 후 대부분 자동 진행</span></div>
+            <h3>AI 업무 비서 — 매일 자동 보고 1종</h3>
+            <p class="desc">매일 열어 보던 자료 1곳을 정해진 시각에 모아, 요약 보고를 텔레그램이나 이메일로 보내 드리는 흐름을 만들어 드립니다.</p>
+            <p class="price">180,000원<small>스탠다드</small></p>
+            <ul class="spec">
+              <li><b>범위</b><span>자료 1곳(공식 API·CSV·공개 웹), 매일 보고 1종, 받는 곳 1곳</span></li>
+              <li><b>받는 것</b><span>소스 코드·설정, 보고 양식, 시험 실행 3회분</span></li>
+              <li><b>기간</b><span>5일 · 수정 2회</span></li>
+            </ul>
+            <div class="card-btns">
+              <a class="btn btn-primary btn-sm js-buy" data-buy="kmong-910883" href="https://kmong.com/gig/910883" target="_blank" rel="noopener" hidden>크몽에서 구매</a>
+              <span class="btn btn-sm js-soon" data-soon="kmong-910883" aria-disabled="true">구매 준비 중</span>
+            </div>
+            <p class="card-note">판매 페이지를 준비하고 있어요. 먼저 안내받으려면 대기자 명단을 이용해 주세요.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-tag"><span class="tag tag-digital">디지털 상품</span><span class="tag tag-auto">판매 중</span></div>
+            <h3>블로그 자동 발행 + 4대 검색엔진 등록 매뉴얼</h3>
+            <p class="desc">발행 파이프라인과 구글·Bing·네이버·다음 등록, '노출 0' 진단을 절차·프롬프트·체크리스트로 정리한 PDF.</p>
+            <p class="price">19,000원<small>핵심편부터</small></p>
+            <ul class="spec">
+              <li><b>범위</b><span>핵심편 PDF 35쪽 (정식판·자산 팩은 크몽)</span></li>
+              <li><b>받는 것</b><span>PDF 파일</span></li>
+              <li><b>전달</b><span>판매처 안내에 따라 파일 발송</span></li>
+            </ul>
+            <div class="card-btns">
+              <a class="btn btn-primary btn-sm" href="https://smartstore.naver.com/ellilabs/products/13960864781?nt_source=ellijobs&amp;nt_medium=home&amp;nt_detail=blog_manual" target="_blank" rel="noopener">스마트스토어에서 구매</a>
+              <a class="btn btn-ghost btn-sm" href="https://kmong.com/self-marketing/886026/mObsBlHySH" target="_blank" rel="noopener">크몽에서 패키지 보기</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-tag"><span class="tag tag-digital">디지털 상품</span><span class="tag tag-auto">판매 중</span></div>
+            <h3>검색등록·색인 진단 체크리스트 + 엑셀 기록표</h3>
+            <p class="desc">4곳 등록 순서와 곳마다 '완료 증거' 칸, 노출 0 진단 7항목, 1주 뒤 재측정까지 따라 하는 도구.</p>
+            <p class="price">9,000원</p>
+            <ul class="spec">
+              <li><b>범위</b><span>PDF 9쪽 + 엑셀 기록표 6시트</span></li>
+              <li><b>받는 것</b><span>PDF·엑셀 파일</span></li>
+              <li><b>전달</b><span>판매처 안내에 따라 파일 발송</span></li>
+            </ul>
+            <div class="card-btns">
+              <a class="btn btn-primary btn-sm" href="https://smartstore.naver.com/ellilabs/products/13960865812?nt_source=ellijobs&amp;nt_medium=home&amp;nt_detail=checklist" target="_blank" rel="noopener">스마트스토어에서 구매</a>
+              <a class="btn btn-ghost btn-sm" href="https://kmong.com/self-marketing/886031/a6sSP95Ed2" target="_blank" rel="noopener">크몽에서 보기</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-tag"><span class="tag tag-digital">디지털 상품</span><span class="tag tag-auto">판매 중</span></div>
+            <h3>전자책 · 1인 사업자 AI 업무 자동화</h3>
+            <p class="desc">견적·정산·고객응대 3개 업무를 AI 반자동으로 넘기는 실행서. 지시문 20개와 양식 3종, 30일 실행표.</p>
+            <p class="price">19,900원</p>
+            <ul class="spec">
+              <li><b>범위</b><span>PDF 46쪽</span></li>
+              <li><b>받는 것</b><span>PDF 파일</span></li>
+              <li><b>다른 책</b><span><a href="https://ellilabs.com/ebook" target="_blank" rel="noopener">처음 치는 파크골프 등 전체 보기</a></span></li>
+            </ul>
+            <div class="card-btns">
+              <a class="btn btn-primary btn-sm" href="https://smartstore.naver.com/ellilabs/products/13960863499?nt_source=ellijobs&amp;nt_medium=home&amp;nt_detail=solo_ai" target="_blank" rel="noopener">스마트스토어에서 구매</a>
+              <a class="btn btn-ghost btn-sm" href="https://ctee.kr/item/store/122659?utm_source=ellijobs&amp;utm_medium=home&amp;utm_campaign=solo_ai_ebook" target="_blank" rel="noopener">크티에서 보기</a>
+            </div>
+          </article>
+        </div>
+        <p class="products-note">결제·환불·파일 전달은 각 판매처(크몽·네이버 스마트스토어·크티) 규정을 따릅니다. 표시 가격은 2026년 12월 28일 기준입니다.</p>
+      </div>
+    </section>
+
+    <section class="sec" id="process">
+      <div class="wrap">
+        <div class="sec-head">
+          <p class="kicker">구매 후 이렇게 진행돼요</p>
+          <h2>결제부터 납품까지, 5단계</h2>
+          <p>구축 상품 기준입니다. 정해진 안내는 자동으로 보내 드리고, 고객님이 직접 하실 일은 양식 작성과 계정 연결뿐이에요.</p>
+        </div>
+        <ol class="steps">
+          <li class="step"><h3>착수 안내<span class="who who-auto">자동</span></h3><p>결제가 확인되면 착수 안내와 입력 양식, 예상 일정을 보내 드려요.</p></li>
+          <li class="step"><h3>입력 양식 작성<span class="who who-you">고객님</span></h3><p>블로그 주제·발행 주기, 또는 보고받을 내용·시간과 사용할 AI를 고르시면 돼요.</p></li>
+          <li class="step"><h3>계정 연결<span class="who who-you">고객님</span></h3><p>그림 안내를 따라 API 키와 블로그 연결 인증을 직접 발급해요. 비밀번호는 받지 않아요.</p></li>
+          <li class="step"><h3>구축·중간 보고<span class="who who-auto">자동</span></h3><p>표준 구조로 구축하고 테스트를 한 번 돌린 뒤, 결과 화면을 보내 드려요.</p></li>
+          <li class="step"><h3>납품·사용 점검<span class="who who-auto">자동</span></h3><p>사용법 문서와 함께 납품하고 수정 요청을 받아요. 7일 뒤 잘 쓰고 계신지 점검해 드려요.</p></li>
+        </ol>
+        <div class="callout"><b>사람이 직접 보는 경우</b> — 입력 내용이 상품 범위를 벗어날 때, 계정 연결이 3일 넘게 안 될 때, 테스트가 두 번 실패할 때, 환불·불만 문의는 자동으로 처리하지 않고 엘리랩스 대표가 직접 확인합니다. 디지털 상품은 결제 확인 후 판매처 안내에 따라 파일을 보내 드려요.</div>
+      </div>
+    </section>
+
+    <section class="sec sec-soft" id="staff">
+      <div class="wrap">
+        <div class="sec-head">
+          <p class="kicker">첫 번째 고수, 엘리랩스</p>
+          <h2>AI 직원이 매일 일하는 회사가<br>직접 만들어 드립니다</h2>
+          <p>엘리랩스는 대표 1명과 AI 직원들이 함께 운영합니다. 상품은 우리가 매일 돌리는 구조를 그대로 옮긴 것입니다.</p>
+        </div>
+        <div class="staff">
+          <article class="card">
+            <div class="staff-top"><div class="avatar av-elli">엘</div><div><h3>엘리</h3><span>운영총괄(COO)</span></div></div>
+            <ul class="todo"><li>팀별 할 일을 나누고 결과를 검수</li><li>매일 아침 운영 보고 정리</li><li>사람 확인이 필요한 일만 대표에게 전달</li></ul>
+            <div class="metric"><strong>매일 아침</strong><span>운영 보고 · 승인 필요한 일만 따로 표시</span></div>
+          </article>
+          <article class="card">
+            <div class="staff-top"><div class="avatar av-blog">블</div><div><h3>블로그 담당</h3><span>콘텐츠·발행</span></div></div>
+            <ul class="todo"><li>주제 선정 → AI 초안 작성</li><li>100점 기준 품질 채점, 미달 글은 다시 쓰기</li><li>발행 후 공개 화면 확인·원장 기록</li></ul>
+            <div class="metric"><strong>80편</strong><span>자동 발행 원장 기록 (2026.11.25~12.28)</span></div>
+          </article>
+          <article class="card">
+            <div class="staff-top"><div class="avatar av-shorts">쇼</div><div><h3>쇼츠 담당</h3><span>영상 제작</span></div></div>
+            <ul class="todo"><li>대본 → AI 음성 → 영상·자막 제작</li><li>음성 인식·음량·화면 검사 후 통과분만 예약</li><li>유튜브 채널별 일정 관리</li></ul>
+            <div class="metric"><strong>6개 채널</strong><span>영상 품질 채점 121건 (2026.12.2~12.28)</span></div>
+          </article>
+        </div>
+        <p class="disclaimer">'AI 직원'은 엘리랩스가 운영하는 AI 에이전트의 역할 이름입니다. 숫자는 내부 운영 기록의 건수이며, 성과나 수익을 약속하지 않습니다.</p>
+      </div>
+    </section>
+
+    <section class="sec" id="cases">
+      <div class="wrap">
+        <div class="sec-head">
+          <p class="kicker">사례</p>
+          <h2>엘리랩스가 직접 만들고<br>지금도 운영하는 것들</h2>
+        </div>
+        <div class="cases">
+          <article class="card case">
+            <h3>앱 4개, Google Play 출시</h3>
+            <p>기획부터 출시까지 AI 직원과 함께 만든 앱입니다.</p>
+            <ul class="applist">
+              <li><a href="https://play.google.com/store/apps/details?id=com.ellijobs.inyeon" target="_blank" rel="noopener">인연 <small>사주 캐릭터 궁합</small></a></li>
+              <li><a href="https://play.google.com/store/apps/details?id=com.ellijobs.parkscore" target="_blank" rel="noopener">파크스코어 <small>파크골프 스코어카드</small></a></li>
+              <li><a href="https://play.google.com/store/apps/details?id=com.ellijobs.parknote" target="_blank" rel="noopener">파크공략노트 <small>코스 공략 노트</small></a></li>
+              <li><a href="https://play.google.com/store/apps/details?id=com.zemigolf.parkgolf" target="_blank" rel="noopener">재미파크 <small>3D 파크골프 게임</small></a></li>
+            </ul>
+          </article>
+          <article class="card case">
+            <h3>블로그 자동 발행 + 품질 채점</h3>
+            <p>주제 캘린더 → AI 초안 → 100점 채점 → 예약 발행 → 공개 확인까지 매일 자동으로 돌아갑니다. 'AI 블로그 자동 발행 시스템' 상품의 원형입니다.</p>
+            <p><a href="https://blog.ellijobs.com/" target="_blank" rel="noopener">AI웍스 블로그 보기 →</a></p>
+            <p class="src">근거: 발행 원장 80편, 채점 원장 502건(통과 433·미달 69)</p>
+          </article>
+          <article class="card case">
+            <h3>매일 아침 자동 보고 · 유튜브 6채널</h3>
+            <p>여러 곳의 운영 숫자를 매일 아침 한 장으로 받아 봅니다. 'AI 업무 비서' 상품의 원형이에요. 유튜브는 엘리랩스TV 등 6개 채널을 운영합니다.</p>
+            <p><a href="https://www.youtube.com/@ellijobs" target="_blank" rel="noopener">엘리랩스TV 운영일지 보기 →</a></p>
+            <p class="src">근거: 엘리랩스 채널 목록(2026-12-28)</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec sec-soft" id="waitlist">
+      <div class="wrap">
+        <div class="wait">
+          <div class="sec-head">
+            <p class="kicker" style="color:#a5b4fc">대기자 명단</p>
+            <h2>맞춤 범위가 필요하거나,<br>고수로 함께하고 싶다면</h2>
+            <p>지금은 정해진 범위의 상품만 판매합니다. 맞춤 범위 상품과 외부 고수 합류는 다음 단계에서 열 예정이에요.</p>
+          </div>
+          <div class="wait-grid">
+            <div class="wait-card">
+              <h3>일을 맡기고 싶은 분</h3>
+              <p>상품 범위보다 큰 자동화·앱·콘텐츠 작업이 필요하시면, 맞춤 상품이 열릴 때 먼저 알려 드릴게요.</p>
+              <span class="btn btn-sm" aria-disabled="true">명단 신청 준비 중</span>
+            </div>
+            <div class="wait-card">
+              <h3>AI 고수로 함께하고 싶은 분</h3>
+              <p>바이브코딩·자동화로 일을 끝내는 분이라면, 외부 고수 입점이 열릴 때 먼저 연락드릴게요.</p>
+              <span class="btn btn-sm" aria-disabled="true">명단 신청 준비 중</span>
+            </div>
+          </div>
+          <p class="wait-note">신청 양식은 개인정보 처리방침과 함께 곧 열립니다. 그전까지는 위 상품의 판매처 메시지로 문의해 주세요.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="faq">
+      <div class="wrap">
+        <div class="sec-head"><p class="kicker">자주 묻는 질문</p><h2>구매 전에 확인하세요</h2></div>
+        <div class="faq">
+          <details><summary>맞춤 범위로 만들어 줄 수도 있나요?</summary><p>지금은 가격과 범위가 정해진 상품만 판매합니다. 맞춤 범위가 필요하시면 대기자 명단에서 안내를 먼저 받아 보세요.</p></details>
+          <details><summary>제 계정 비밀번호를 알려 드려야 하나요?</summary><p>아니요. 비밀번호는 받지 않습니다. API 키와 블로그 연결 인증은 그림 안내를 보고 고객님이 직접 발급합니다.</p></details>
+          <details><summary>검색 순위나 수익을 보장하나요?</summary><p>보장하지 않습니다. 정해진 범위의 시스템을 만들어 드리고, 시험 운행 결과로 동작을 확인해 드립니다.</p></details>
+          <details><summary>운영비가 따로 드나요?</summary><p>AI 서비스 사용료는 고객님 계정으로 직접 청구됩니다. 블로그 글 1편에 약 100~500원 정도로 예상하며, 모델과 분량에 따라 달라집니다. 고객님 PC에서 실행하면 서버비는 들지 않습니다.</p></details>
+          <details><summary>네이버 블로그·티스토리도 자동 발행되나요?</summary><p>스탠다드 상품은 블로거·워드프레스 중 1곳을 공식 API로 연결합니다. 네이버·티스토리는 로그인 자동화를 하지 않습니다.</p></details>
+          <details><summary>환불은 어떻게 하나요?</summary><p>결제한 판매처(크몽·네이버 스마트스토어·크티)의 환불 규정을 따릅니다.</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="ftr">
+    <div class="wrap ftr-grid">
+      <div>
+        <a class="logo" href="/">엘리잡스<small>ellijobs</small></a>
+        <p class="legal">엘리잡스는 엘리랩스가 운영합니다. 상품 결제·환불·파일 전달은 각 판매처에서 진행되며, 엘리잡스는 결과·검색 순위·수익을 보장하지 않습니다.<br>© <span id="y">2026</span> ellijobs · ellilabs</p>
+      </div>
+      <div>
+        <b style="color:var(--ink)">엘리랩스</b>
+        <ul style="margin-top:8px">
+          <li><a href="https://ellilabs.com/" target="_blank" rel="noopener">엘리랩스 홈</a></li>
+          <li><a href="https://ellilabs.com/ebook" target="_blank" rel="noopener">전자책</a></li>
+          <li><a href="https://www.youtube.com/@ellijobs" target="_blank" rel="noopener">엘리랩스TV</a></li>
+        </ul>
+      </div>
+      <div>
+        <b style="color:var(--ink)">엘리잡스 서비스</b>
+        <ul style="margin-top:8px">
+          <li><a href="https://tools.ellijobs.com/" target="_blank" rel="noopener">엘리랩스 도구함</a></li>
+          <li><a href="https://blog.ellijobs.com/" target="_blank" rel="noopener">AI웍스 블로그</a></li>
+          <li><a href="https://parkscore.ellijobs.com/" target="_blank" rel="noopener">파크스코어</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // 구매 버튼 스위치: 크몽 심사 승인 후 값을 true로 바꾸면 '구매 준비 중' 대신 구매 링크가 보입니다.
+    var BUY_READY = { 'kmong-910855': false, 'kmong-910883': false };
+    Object.keys(BUY_READY).forEach(function (k) {
+      if (!BUY_READY[k]) return;
+      document.querySelectorAll('[data-buy="' + k + '"]').forEach(function (a) { a.hidden = false; });
+      document.querySelectorAll('[data-soon="' + k + '"]').forEach(function (s) {
+        s.hidden = true;
+        var n = s.closest('.card').querySelector('.card-note'); if (n) n.hidden = true;
+      });
+    });
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
 </html>
