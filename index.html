@@ -23,7 +23,7 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-  <link rel="stylesheet" href="/css/site.css?v=20261228">
+  <link rel="stylesheet" href="/css/site.css?v=20261231">
 
   <script type="application/ld+json">
   {
@@ -372,15 +372,42 @@
             <div class="wait-card">
               <h3>일을 맡기고 싶은 분</h3>
               <p>상품 범위보다 큰 자동화·앱·콘텐츠 작업이 필요하시면, 맞춤 상품이 열릴 때 먼저 알려 드릴게요.</p>
-              <span class="btn btn-sm" aria-disabled="true">명단 신청 준비 중</span>
+              <form class="wait-form" data-kind="client" novalidate>
+                <label for="client-email">이메일</label>
+                <input id="client-email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="254" placeholder="name@example.com" required>
+                <label for="client-field">맡기고 싶은 일</label>
+                <select id="client-field" name="field" required><option value="">골라 주세요</option><option>블로그·콘텐츠 자동화</option><option>업무 보고·데이터 자동화</option><option>앱·웹 제작</option><option>영상·쇼츠 제작</option><option>기타</option></select>
+                <label for="client-memo">어떤 일인가요? <small>(선택)</small></label>
+                <textarea id="client-memo" name="memo" rows="3" maxlength="300" placeholder="예: 매일 주문 내역을 모아 메일로 받고 싶어요"></textarea>
+                <div class="wait-hp" aria-hidden="true"><label>비워 두세요<input name="website" tabindex="-1" autocomplete="off"></label></div>
+                <label class="wait-check"><input type="checkbox" name="agree_privacy"><span>[필수] 개인정보 수집·이용에 동의하며, 만 14세 이상입니다.</span></label>
+                <p class="wait-consent">항목: 이메일, 분야, 메모(선택) · 목적: 맞춤 상품 오픈 안내 · 보관: 신청일부터 1년, 요청하면 바로 삭제. 동의하지 않을 수 있지만 그 경우 명단에 등록되지 않습니다. <a href="/privacy" target="_blank">처리방침 보기</a></p>
+                <label class="wait-check"><input type="checkbox" name="agree_mail"><span>[필수] 맞춤 상품 오픈 안내 메일을 받는 데 동의합니다.</span></label>
+                <button class="btn btn-primary" type="submit">오픈 안내 신청하기</button>
+                <p class="wait-msg" role="status" aria-live="polite"></p>
+              </form>
             </div>
             <div class="wait-card">
               <h3>AI 고수로 함께하고 싶은 분</h3>
               <p>바이브코딩·자동화로 일을 끝내는 분이라면, 외부 고수 입점이 열릴 때 먼저 연락드릴게요.</p>
-              <span class="btn btn-sm" aria-disabled="true">명단 신청 준비 중</span>
+              <form class="wait-form" data-kind="expert" novalidate>
+                <label for="expert-email">이메일</label>
+                <input id="expert-email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="254" placeholder="name@example.com" required>
+                <label for="expert-field">주로 하는 일</label>
+                <select id="expert-field" name="field" required><option value="">골라 주세요</option><option>자동화·AI 에이전트</option><option>앱·웹 개발</option><option>영상·콘텐츠 제작</option><option>마케팅·데이터</option><option>기타</option></select>
+                <label for="expert-memo">소개나 작업물 주소 <small>(선택)</small></label>
+                <textarea id="expert-memo" name="memo" rows="3" maxlength="300" placeholder="예: 업무 자동화 도구를 만들고 있어요"></textarea>
+                <div class="wait-hp" aria-hidden="true"><label>비워 두세요<input name="website" tabindex="-1" autocomplete="off"></label></div>
+                <label class="wait-check"><input type="checkbox" name="agree_privacy"><span>[필수] 개인정보 수집·이용에 동의하며, 만 14세 이상입니다.</span></label>
+                <p class="wait-consent">항목: 이메일, 분야, 메모(선택) · 목적: 고수 입점 안내 · 보관: 신청일부터 1년, 요청하면 바로 삭제. 동의하지 않을 수 있지만 그 경우 명단에 등록되지 않습니다. <a href="/privacy" target="_blank">처리방침 보기</a></p>
+                <label class="wait-check"><input type="checkbox" name="agree_mail"><span>[필수] 고수 입점 안내 메일을 받는 데 동의합니다.</span></label>
+                <button class="btn btn-primary" type="submit">입점 안내 신청하기</button>
+                <p class="wait-msg" role="status" aria-live="polite"></p>
+              </form>
             </div>
           </div>
-          <p class="wait-note">신청 양식은 개인정보 처리방침과 함께 곧 열립니다. 그전까지는 위 상품의 판매처 메시지로 문의해 주세요.</p>
+          <p class="wait-note">신청은 안내 순서를 위한 등록이며, 계약이나 입점 확정이 아닙니다. 비밀번호나 주민등록번호 같은 정보는 메모에 적지 마세요.</p>
+          <noscript><p class="wait-note">신청하려면 브라우저의 자바스크립트를 켜 주세요.</p></noscript>
         </div>
       </div>
     </section>
@@ -421,6 +448,7 @@
           <li><a href="https://tools.ellijobs.com/" target="_blank" rel="noopener">엘리랩스 도구함</a></li>
           <li><a href="https://blog.ellijobs.com/" target="_blank" rel="noopener">AI웍스 블로그</a></li>
           <li><a href="https://parkscore.ellijobs.com/" target="_blank" rel="noopener">파크스코어</a></li>
+          <li><a href="/privacy"><b>개인정보 처리방침</b></a></li>
         </ul>
       </div>
     </div>
@@ -437,6 +465,47 @@
         var n = s.closest('.card').querySelector('.card-note'); if (n) n.hidden = true;
       });
     });
+    // 대기자 명단 신청
+    (function () {
+      var forms = document.querySelectorAll('.wait-form'), token = null;
+      function getToken() {
+        return fetch('/api/waitlist', { cache: 'no-store' }).then(function (r) { return r.json(); })
+          .then(function (d) { token = d.token || null; }).catch(function () { token = null; });
+      }
+      forms.forEach(function (f) {
+        var msg = f.querySelector('.wait-msg'), btn = f.querySelector('button');
+        function say(t, el) { msg.textContent = t; msg.className = 'wait-msg is-error'; if (el) { el.setAttribute('aria-invalid', 'true'); el.focus(); } }
+        f.addEventListener('focusin', function () { if (!token) getToken(); }, { once: true });
+        f.addEventListener('input', function (e) { e.target.removeAttribute('aria-invalid'); });
+        f.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var el = f.elements;
+          msg.textContent = '';
+          if (!el.email.value.trim() || !el.email.checkValidity()) return say('이메일 주소를 다시 확인해 주세요.', el.email);
+          if (!el.field.value) return say('분야를 골라 주세요.', el.field);
+          if (!el.agree_privacy.checked) return say('개인정보 수집·이용 동의가 필요해요.', el.agree_privacy);
+          if (!el.agree_mail.checked) return say('안내 메일 받기 동의가 필요해요.', el.agree_mail);
+          var label = btn.textContent, body = { kind: f.dataset.kind, email: el.email.value, field: el.field.value, memo: el.memo.value, website: el.website.value, agree_privacy: true, agree_mail: true };
+          btn.disabled = true; btn.textContent = '보내는 중…';
+          function send() {
+            body.token = token;
+            return fetch('/api/waitlist', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) }).then(function (r) { return r.json(); });
+          }
+          function wait(ms) { return new Promise(function (r) { setTimeout(r, ms); }); }
+          (token ? Promise.resolve() : getToken()).then(send).then(function (d) {
+            // 양식을 오래 열어 두었거나 너무 빨리 눌렀으면 새 확인값으로 한 번만 다시 보낸다.
+            return d.code === 'token' ? getToken().then(function () { return wait(3300); }).then(send) : d;
+          }).then(function (d) {
+            btn.disabled = false; btn.textContent = label;
+            if (!d.ok) return say(d.error || '저장하지 못했어요. 잠시 뒤 다시 시도해 주세요.', d.field === 'email' ? el.email : null);
+            var done = document.createElement('p');
+            done.className = 'wait-done'; done.tabIndex = -1; done.setAttribute('role', 'status');
+            done.textContent = '신청되었습니다. 준비되면 적어 주신 이메일로 알려 드릴게요.';
+            f.replaceWith(done); done.focus();
+          }).catch(function () { btn.disabled = false; btn.textContent = label; say('연결이 원활하지 않아요. 잠시 뒤 다시 시도해 주세요.'); });
+        });
+      });
+    })();
     document.getElementById('y').textContent = new Date().getFullYear();
   </script>
 </body>

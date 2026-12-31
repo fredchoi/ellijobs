@@ -1,3 +1,9 @@
 # apex → www (301 redirect, 2차 도메인 유지)
 https://ellijobs.com/*  https://www.ellijobs.com/:splat  301
 http://ellijobs.com/*   https://www.ellijobs.com/:splat  301
+
+# 배포 폴더에 함께 올라가는 내부 파일은 보여 주지 않는다
+/wrangler.toml  /  302
+/db/*  /  302
+/CLAUDE.md  /  302
+/README.md  /  302

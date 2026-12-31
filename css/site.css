@@ -150,6 +150,32 @@ img,svg{display:block}
 .wait .btn[aria-disabled="true"]{background:rgba(255,255,255,.08);color:#94a3b8;border-color:rgba(255,255,255,.12)}
 .wait-note{font-size:13px;color:#94a3b8;margin:16px 0 0}
 
+.wait-form{display:flex;flex-direction:column}
+.wait-form>label:not(.wait-check){font-size:15px;font-weight:700;color:#fff;margin:0 0 6px}
+.wait-form small{font-weight:500;color:#94a3b8;font-size:13px}
+.wait-form input[type=email],.wait-form select,.wait-form textarea{width:100%;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:2px solid transparent;border-radius:10px;padding:11px 12px;min-height:48px;margin:0 0 14px}
+.wait-form textarea{resize:vertical}
+.wait-form :is(input,select,textarea):focus-visible{outline:3px solid #a5b4fc;outline-offset:1px}
+.wait-form [aria-invalid=true]{border-color:#f87171}
+.wait-check{display:flex;gap:10px;align-items:flex-start;font-size:15px;color:#e2e8f0;padding:8px 0;cursor:pointer}
+.wait-check input{width:22px;height:22px;margin:1px 0 0;flex:none;accent-color:var(--brand)}
+.wait-card .wait-consent{font-size:13px;color:#a8b3c5;margin:0 0 6px 32px}
+.wait-consent a{text-decoration:underline;color:#e2e8f0;white-space:nowrap}
+.wait-form .btn{margin-top:12px;width:100%}
+.wait-form .btn:disabled{background:rgba(255,255,255,.12);color:#cbd5e1}
+.wait-card .wait-msg{margin:10px 0 0;min-height:24px;font-size:15px}
+.wait-card .wait-msg.is-error{color:#fca5a5}
+.wait-card .wait-done{margin:0;padding:18px;border-radius:12px;background:rgba(16,185,129,.14);border:1px solid rgba(52,211,153,.4);color:#d1fae5;font-size:16px}
+.wait-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+
+/* 처리방침 */
+.doc{max-width:760px;padding-top:40px;padding-bottom:64px}
+.doc h1{font-size:clamp(28px,5vw,36px);letter-spacing:-.03em;margin:0 0 6px}
+.doc h2{font-size:20px;margin:32px 0 8px}
+.doc p,.doc li{font-size:16px;color:var(--ink-2)}
+.doc ul{padding-left:20px}
+.doc a{text-decoration:underline}
+
 /* faq */
 .faq{max-width:800px}
 .faq details{border-bottom:1px solid var(--line);padding:16px 0}
